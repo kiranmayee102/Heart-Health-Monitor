@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+tf_env/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+# Large datasets
+mitbih_train.csv
+mitbih_test.csv
